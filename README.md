@@ -11,7 +11,7 @@ A supervised machine learning project comparing five classification algorithms t
 
 ## 1. Project Overview
 
-This project applies supervised machine learning to predict loan defaults using financial and demographic information from 35,000 loan applications.
+This project applies supervised machine learning to predict loan defaults using financial and demographic information from 35,000 loan applications as the dataset are generated dataset.
 
 Developed in KNIME Analytics Platform as part of an undergraduate data analytics assessment at the University of Technology Sydney (UTS), the project evaluates five classification algorithms and examines how different data preprocessing strategies affect predictive performance.
 
@@ -332,22 +332,19 @@ The findings demonstrate the potential value of predictive analytics while highl
 
 ---
 
-## 14. Project Context
+## 14. Project Background
 
-**University:** University of Technology Sydney (UTS)
+**Institution:** University of Technology Sydney (UTS)
 
-**Subject:** 31250 Introduction to Data Analytics
+**Academic Subject:** Introduction to Data Analytics (31250)
 
-**Assessment:** Assignment 3 - Data Mining in Action
+**Project Type:** Applied Machine Learning and Predictive Analytics
 
-**Software:** KNIME Analytics Platform
+**Technology:** KNIME Analytics Platform
 
-**Project Type:** Undergraduate Applied Machine Learning Project
+Originally developed during my undergraduate studies at the University of Technology Sydney, this project applies supervised machine learning techniques to a financial risk assessment problem.
 
-This project demonstrates practical experience in data preprocessing, supervised machine learning, model evaluation and communicating analytical findings within a financial business context.
-
----
-
+The project demonstrates practical experience in data preprocessing, classification modelling, performance evaluation and interpreting analytical findings to support business decision-making.
 ## 15. Skills Demonstrated
 
 - Applied Data Science
